@@ -1,0 +1,28 @@
+@font-face {
+    font-family: apple;
+    src: url(fonts/sf-pro-text-11.ttf);
+}
+
+body {
+    background-color: #191D32;
+    font-family: apple;
+    color: white;
+    text-align: center;
+}
+
+h1,
+pre,
+hr,
+a {
+    color: white;
+    font-family: apple;
+}
+
+img {
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+#sub {
+    margin-top: -18px;
+}
