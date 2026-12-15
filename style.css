@@ -8,6 +8,10 @@ body {
     font-family: apple;
     color: white;
     text-align: center;
+    background-image: url(images/Pirouette.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 h1,
@@ -18,7 +22,7 @@ a {
     font-family: apple;
 }
 
-img {
+#album {
     border-radius: 20px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
 }
