@@ -14,53 +14,67 @@
     <a href="https://youtu.be/lBCrfUEK1Rg" target="_blank" title="2hollis - Sophie">
         <img id="album" src="images/album_art.jpg" alt="Album Art Cover" height="200">
     </a>
-    <audio autoplay muted>
-        <source src="audio/rain.wav" type="audio/wav">
-    </audio>
     <br><br>
-    <button style="background-color: aliceblue; border-radius: 25px;">Click Me</button>
-    <br>
+    <!--Audio Controls in HTML-->
+    <div class="music-controls" style="position: absolute; top: 52%; left: 50%; transform: translate(-50%, -50%);">
+
+        <div class="buttons">
+            <button id="rewind" style="border-radius: 12px;"><img src="icons/rewind.svg"></button>
+            <button id="playPause"><img id="playIcon" src="icons/play.svg" alt="Play"></button>
+            <button id="forward"><img src="icons/goforward.svg"></button>
+        </div>
+
+        <div class="seekbar">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="progress" value="0" min="0" max="100">
+            <span id="duration">0:00</span>
+        </div>
+    </div>
+    <br><br><br><br>
+    <audio id="player" src="audio/sophie.flac" type="audio/flac"></audio>
+    <script src="script.js"></script>
+    <h1><b><i><u>Lyrics</u></i></b></h1>
     <pre>
-Sophie come & find me now
-I'm in the place I told you about
-Sophie I still taste you on my mouth
-Cause leavings short
-And forgetting is long
-Love is bound (Sophie girl come find me)
-Won’t you find me (Sophie girl come find me)
-(Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-Won’t you find me (Sophie girl come find me)
-(Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-Sophie girl I wish you knew my voice was trying to touch the wind to find your hearing
-Back to the beginning, you were holding a white cross, sun kissed sitting and I kept grinning
-If we forget everything is there such a thing anymore
-Girl I’ll keep grinning, oh yeah It’s just a face of war (Sophie girl come find me)
-Won’t you find me (Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-Won’t you find me (Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-My Sophie (Sophie girl come find me)
-(Sophie girl come find me)
-(Sophie girl come find me) whoo
-(Sophie girl come find me)
-(Sophie girl come find me) (one, two, three …)
-Sophie come & find me now (one, two, three) (one, two, three)
-I'm in the place I told you about (one, two, three) (one, two, three)
-Sophie I still taste you on my mouth
-Cause leavings short and forgetting is long
-Love is bound (Sophie girl come find me)
-Won’t you find me
-My Sophie
-Oh my Sophie (Sophie girl come find me)
-Won’t you find me
-My Sophie
-Oh my Sophie
-Sophie (sophie)
+        Sophie come & find me now
+        I'm in the place I told you about
+        Sophie I still taste you on my mouth
+        Cause leavings short
+        And forgetting is long
+        Love is bound (Sophie girl come find me)
+        Won’t you find me (Sophie girl come find me)
+        (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        Won’t you find me (Sophie girl come find me)
+        (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        Sophie girl I wish you knew my voice was trying to touch the wind to find your hearing
+        Back to the beginning, you were holding a white cross, sun kissed sitting and I kept grinning
+        If we forget everything is there such a thing anymore
+        Girl I’ll keep grinning, oh yeah It’s just a face of war (Sophie girl come find me)
+        Won’t you find me (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        Won’t you find me (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        My Sophie (Sophie girl come find me)
+        (Sophie girl come find me)
+        (Sophie girl come find me) whoo
+        (Sophie girl come find me)
+        (Sophie girl come find me) (one, two, three …)
+        Sophie come & find me now (one, two, three) (one, two, three)
+        I'm in the place I told you about (one, two, three) (one, two, three)
+        Sophie I still taste you on my mouth
+        Cause leavings short and forgetting is long
+        Love is bound (Sophie girl come find me)
+        Won’t you find me
+        My Sophie
+        Oh my Sophie (Sophie girl come find me)
+        Won’t you find me
+        My Sophie
+        Oh my Sophie
+        Sophie (sophie)
     </pre>
 </body>
 

@@ -12,6 +12,58 @@ body {
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
+
+    .music-controls {
+        width: 400px;
+        padding: 20px;
+        border-radius: 16px;
+        color: white;
+        font-family: apple;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        margin-bottom: 18px;
+    }
+
+    .buttons button {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 22px;
+        cursor: pointer;
+    }
+
+    #playPause {
+        font-size: 30px;
+    }
+
+    .seekbar {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .seekbar span {
+        font-size: 11px;
+        color: #aaa;
+        min-width: 30px;
+    }
+
+    #progress {
+        flex: 1;
+        height: 4px;
+        accent-color: #fa2d48;
+        cursor: pointer;
+    }
+
+
+
+
+
 }
 
 h1,
