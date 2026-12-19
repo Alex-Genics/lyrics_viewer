@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Theeraa Theeraa - Parvatish Pradeep | Lyrics</title>
+    <meta name="description" content="An Apple Music inspired lyrics viewer.">
+    <link rel="icon" href="images/Butterflies.jpg" type="image/jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="theeraa">
+    <a href="index.html" class="back"><img src="icons/back.svg" alt="Back"></a>
+    <h1>Theeraa Theeraa</h1>
+    <h3 id="sub">Parvatish Pradeep</h3>
+    <a href="https://youtu.be/sTUawdDcGZM" target="_blank" title="Parvatish Pradeep - Theeraa Theeraa">
+        <img id="album" src="images/album_art1.jpg" alt="Album Art Cover" height="200">
+    </a>
+    <br><br>
+    <!--Audio Controls in HTML-->
+    <div class="music-controls" style="position: absolute; top: 52%; left: 50%; transform: translate(-50%, -50%);">
+
+        <div class="buttons">
+            <button id="rewind" style="border-radius: 12px;"><img src="icons/rewind.svg"></button>
+            <button id="playPause" aria-label="Play">
+                <img class="icon-play" src="icons/play.svg" alt="">
+                <img class="icon-pause" src="icons/pause.svg" alt="">
+            </button>
+            <button id="forward"><img src="icons/goforward.svg"></button>
+        </div>
+
+        <div class="seekbar">
+            <span id="currentTime">0:00</span>
+            <div class="bar">
+                <div class="bar-track">
+                    <div class="bar-fill" id="barFill"></div>
+                </div>
+                <input type="range" id="progress" value="0" min="0" max="1000">
+            </div>
+            <span id="duration">0:00</span>
+        </div>
+    </div>
+    <br><br><br><br>
+    <audio id="player" src="audio/theera.flac" type="audio/flac"></audio>
+    <script src="script.js"></script>
+    <h1><b><i><u>Lyrics</u></i></b></h1>
+    <pre id="malayalam">
+        ഓ ഓ
+        ഞാനൊരു ദൂരങ്ങളേറി വന്നു നിന്നിലായിതാ
+        തോരാതെ പെയ്യുന്ന മാരിപോലെ മോഹമെന്നിതാ
+        നിന്നൊരു ഓരോരോ ലോകമായി മാറിയെന്നിതാ
+        കൂടെ നീ എന്നോടൊരല്പ നേരമൊന്നു വാതയാ
+        മോഹങ്ങളേറുന്ന രാവിതിൽ നിലാവും എന്തിനോ
+        കാണാതെ പോവല്ലേ പാതി ജീവനേ തിരഞ്ഞുവോ
+        കാതിലായ് കാതലേ നീ ചൊല്ലുമോ
+        എന്നിലായ് നീ അലയായ്
+        ഓരോരോ താരാവാരമായ്
+        മെല്ലേ മെല്ലേ നീ മായാജാലമായ്
+        വീണ്ടും വീണ്ടും വാചാലമായ്
+        തേടും നിന്നെ എൻ ഓരമായ്
+        നീയോ നേരായ് നെഞ്ചിൽ നേരെ ഏറിയൊന്നാവോ
+        തമ്മിൽ തമ്മിൽ താനേ താനേ തോരാതൊന്നാവോ
+        ആരാ ആരാ ആരാധികേ
+        തീരാ തീരായാരാമമേ
+        ആരാ ആരാ ആരാധികേ
+        തീരാ തീരായാരാമമേ
+        കനവുകളായിരം മറയുമോരത്ത് പതിയെ
+        പിരിയാതെ ആകുവാൻ
+        കനിവുകളായി മിഴികളോരോരോ
+        കഥയുമായി വന്നുചേർന്നിതാ
+        കനവുകളായിരം മറയുമോരത്ത് പതിയെ
+        പിരിയാതെ ആകുവാൻ
+        കനിവുകളായി മിഴികളോരോരോ
+        കഥയുമായി വന്നുചേർന്നിതാ ആ
+        ആരാ ആരാ ആരാധികേ
+        തീരാ തീരായാരാമമേ
+        ആരാ ആരാ ആരാധികേ
+        തീരാ തീരായാരാമമേ
+
+    </pre>
+</body>
+
+</html>

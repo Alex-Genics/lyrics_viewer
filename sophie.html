@@ -2,13 +2,14 @@
 <html>
 
 <head>
-    <title>Sophie</title>
+    <title>Sophie - 2hollis | Lyrics</title>
     <meta name="description" content="An Apple Music inspired lyrics viewer.">
     <link rel="icon" href="images/Butterflies.jpg" type="image/jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="sophie">
+    <a href="index.html" class="back"><img src="icons/back.svg" alt="Back"></a>
     <h1>Sophie</h1>
     <h3 id="sub">2hollis</h3>
     <a href="https://youtu.be/lBCrfUEK1Rg" target="_blank" title="2hollis - Sophie">
@@ -20,13 +21,21 @@
 
         <div class="buttons">
             <button id="rewind" style="border-radius: 12px;"><img src="icons/rewind.svg"></button>
-            <button id="playPause"><img id="playIcon" src="icons/play.svg" alt="Play"></button>
+            <button id="playPause" aria-label="Play">
+                <img class="icon-play" src="icons/play.svg" alt="">
+                <img class="icon-pause" src="icons/pause.svg" alt="">
+            </button>
             <button id="forward"><img src="icons/goforward.svg"></button>
         </div>
 
         <div class="seekbar">
             <span id="currentTime">0:00</span>
-            <input type="range" id="progress" value="0" min="0" max="100">
+            <div class="bar">
+                <div class="bar-track">
+                    <div class="bar-fill" id="barFill"></div>
+                </div>
+                <input type="range" id="progress" value="0" min="0" max="1000">
+            </div>
             <span id="duration">0:00</span>
         </div>
     </div>
@@ -75,7 +84,7 @@
         My Sophie
         Oh my Sophie
         Sophie (sophie)
-    </pre>
+        </pre>
 </body>
 
 </html>
